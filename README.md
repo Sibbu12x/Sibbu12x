@@ -1,16 +1,48 @@
-## Hi there 👋
+ 👋 Hi, I'm Shivam
 
-<!--
-**Sibbu12x/Sibbu12x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering Student
 
-Here are some ideas to get you started:
+💻 Passionate about Software Development, Problem Solving, and Graphic Designing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🚀 Currently Learning
+
+* C
+* C++
+* Python
+* Data Structures & Algorithms
+* Git & GitHub
+* Full-Stack Web Development
+* Adobe Premiere Pro
+* Adobe Illustrator
+* Adobe InDesign
+* Adobe Photoshop
+
+🛠️ Skills
+
+* C
+* C++
+* Python
+* HTML
+* CSS
+* Git
+* GitHub
+* Basic Graphic Designing
+* Adobe Premiere Pro
+* Adobe Illustrator
+* Adobe InDesign
+* Adobe Photoshop
+
+🎯 Goals
+
+* Build real-world projects
+* Contribute to Open Source
+* Become a Software Engineer
+* Improve my graphic designing skills
+* Create creative and professional design projects
+
+📫 Connect with Me
+
+* LinkedIn: (www.linkedin.com/in/aimwithsibbu12x)
+* Email: ([shivamyadavraja2@gmail.com](mailto:shivamyadavraja2@gmail.com))
+
+⭐ *Code • Design • Learn • Build • Repeat*
